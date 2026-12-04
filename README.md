@@ -1,0 +1,27 @@
+![EOS Re-Connect — USB camera recovery from the menu bar, with an angry-eyed camera](docs/media/banner.jpg)
+
+# EOS Re-Connect
+
+A macOS menu bar app for the moment your EOS camera is plugged in over USB and EOS Utility 3 still can’t see it.
+
+[Download for Mac](https://github.com/Boris-Edu/EOS-Re-Connect/releases/latest/download/EOS-Re-Connect-macOS.zip) · [Project website](https://boris-edu.github.io/EOS-Re-Connect/) · [Release notes](https://github.com/Boris-Edu/EOS-Re-Connect/releases)
+
+## Why I built it
+
+I kept running into the same tethering problem on OS X and macOS. My EOS camera was connected by USB, but EOS Utility couldn’t take control of it. I reported the problem to Canon support. In my experience, they wouldn’t address it. I built EOS Re-Connect so I could repeat the recovery sequence from the menu bar and see where it got stuck.
+
+## Use it
+
+1. Download and unzip the app, move **EOS Re-Connect.app** to Applications, and open it. It adds a camera icon to the menu bar.
+2. Save work in photo apps. Click the camera and choose **Reconnect**. Recovery closes the EOS Utility launcher, EOS Utility 3, and other apps that can claim the camera, including Photos, Preview, Lightroom, and Capture One. It can force-quit apps that stay open.
+3. Follow the off/on prompts with the USB data cable connected. Open the menu bar panel at any point to check progress. EOS Re-Connect launches EOS Utility 3 after it detects the camera again.
+
+If macOS reclaims the connection, enable **Hold connection** before starting another run. This keeps resetting the camera services until EOS Utility quits. Quitting EOS Re-Connect also stops the hold.
+
+## Compatibility and build
+
+Requires macOS 13 or later. The download contains Apple silicon and Intel binaries, is ad-hoc signed, and has no Apple notarization. Install Canon’s EOS Utility 3 separately.
+
+To build locally, run `./build.sh` on a Mac with Xcode or Apple’s Command Line Tools. The script builds and verifies **EOS Re-Connect.app** in the project directory.
+
+Built with Codex.

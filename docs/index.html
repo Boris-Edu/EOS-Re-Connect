@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>EOS Re-Connect · USB camera recovery for macOS</title>
+  <meta name="description" content="Get your Canon EOS camera talking to EOS Utility again. Start USB recovery and follow its progress from the macOS menu bar.">
+  <meta name="theme-color" content="#0a0a0a">
+  <link rel="canonical" href="https://boris-edu.github.io/EOS-Re-Connect/">
+  <meta property="og:title" content="EOS Re-Connect">
+  <meta property="og:description" content="USB camera recovery from the macOS menu bar.">
+  <meta property="og:image" content="https://boris-edu.github.io/EOS-Re-Connect/media/banner.jpg">
+  <link rel="icon" href="media/icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header><nav class="wrap" aria-label="Main navigation">
+    <a class="wordmark" href="#main"><img src="media/icon.png" alt="" width="42" height="42"> EOS Re-Connect</a>
+    <div class="navlinks"><a href="#recovery">Recovery</a><a href="#story">The story</a><a href="https://github.com/Boris-Edu/EOS-Re-Connect">GitHub</a></div>
+  </nav></header>
+  <main id="main">
+    <section class="hero">
+      <img class="hero-photo" src="media/angry-camera.jpg" alt="A black mirrorless camera glares over its lens with two glowing orange eyes." fetchpriority="high">
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">USB recovery for macOS</p>
+          <h1>EOS<br><span>Re-Connect</span></h1>
+          <p class="lead">Camera plugged in. EOS Utility can’t see it? Recover the USB connection from your Mac’s menu bar.</p>
+          <div class="actions"><a class="download" href="https://github.com/Boris-Edu/EOS-Re-Connect/releases/latest/download/EOS-Re-Connect-macOS.zip">Download for Mac</a><a class="source" href="https://github.com/Boris-Edu/EOS-Re-Connect">View source</a></div>
+          <p class="compat">macOS 13+ &nbsp;·&nbsp; Apple silicon &amp; Intel</p>
+        </div>
+      </div>
+    </section>
+    <section id="recovery" class="wrap chapter">
+      <div class="intro"><p class="eyebrow">Using the app</p><h2>Back to <br>tethering<span>.</span></h2>
+        <p>Unzip the download, move the app to Applications, and open it. Click the camera in your menu bar and choose <strong>Reconnect</strong>. The panel shows each step as it happens.</p>
+      </div>
+      <ol class="sequence">
+        <li><h3>Close camera apps</h3><p>Save your edits first. Recovery closes EOS Utility, its launcher, and photo apps that can claim the camera. Apps that stay open can be force-quit.</p></li>
+        <li><h3>Release the USB connection</h3><p>The app resets the macOS camera services so EOS Utility can take control again.</p></li>
+        <li><h3>Switch the camera off, then on</h3><p>Leave the USB data cable connected. Follow the prompts while the app watches for your camera.</p></li>
+        <li><h3>Return to EOS Utility</h3><p>EOS Utility 3 opens once the camera is detected. If macOS keeps reclaiming it, enable <strong>Hold connection</strong> on the next run.</p></li>
+      </ol>
+    </section>
+    <section id="story" class="story"><div class="wrap story-grid">
+      <div><p class="eyebrow">From the developer</p><h2>Why I built it<span>.</span></h2></div>
+      <div><p class="account">“I kept running into the same USB tethering problem on OS X and macOS. I reported it to Canon support. In my experience, they wouldn’t address it.”</p><p>I built EOS Re-Connect to put the recovery steps in one place and show me when it’s time to power-cycle the camera.</p><a class="source" href="https://github.com/Boris-Edu">Boris on GitHub</a></div>
+    </div></section>
+    <section class="wrap install"><div><h2>Installation notes</h2><p>Requires macOS 13 or later and a separate installation of Canon EOS Utility 3. The download is ad-hoc signed and has no Apple notarization. You can also build it locally from the Swift source.</p></div><a class="source" href="https://github.com/Boris-Edu/EOS-Re-Connect/releases">Release notes</a></section>
+  </main>
+  <footer><div class="wrap"><a class="wordmark" href="#main">EOS Re-Connect</a><a href="https://github.com/Boris-Edu/EOS-Re-Connect/issues">Report an issue</a></div></footer>
+</body>
+</html>
