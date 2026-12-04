@@ -40,6 +40,7 @@ h1 span, h2 span { color: var(--orange); }
 .download:hover { color: #17100a; background: #ffa15e; }
 .source { font-weight: 600; text-decoration: underline; text-decoration-color: #77736f; text-underline-offset: .32em; }
 .compat { color: var(--muted); font-size: .81rem; }
+.disclosure { margin-top: 1rem; max-width: 48ch; color: var(--muted); font-size: .94rem; }
 .chapter, .story-grid { display: grid; grid-template-columns: .9fr 1.1fr; gap: clamp(48px, 7vw, 120px); padding-block: clamp(55px, 7vw, 110px); }
 h2 { font-size: clamp(2.55rem, 4vw, 4.1rem); }
 .eyebrow + h2 { margin-top: .8rem; }
