@@ -6,6 +6,14 @@ A macOS menu bar app for the moment your EOS camera is plugged in over USB and E
 
 [Download for Mac](https://github.com/Boris-Edu/EOS-Re-Connect/releases/latest/download/EOS-Re-Connect-macOS.zip) · [Project website](https://boris-edu.github.io/EOS-Re-Connect/) · [Release notes](https://github.com/Boris-Edu/EOS-Re-Connect/releases)
 
+## Screenshots
+
+| Ready to reconnect | Camera power-cycle prompt |
+| --- | --- |
+| [![The menu bar panel with four queued steps and the Reconnect button](docs/media/menu-bar-panel.png)](docs/media/menu-bar-panel.png) | [![The recovery panel showing two completed steps and a prompt to turn the camera off](docs/media/camera-power-cycle.png)](docs/media/camera-power-cycle.png) |
+
+The second screenshot shows the app interface with a simulated camera connection.
+
 ## Why I built it
 
 I kept running into the same tethering problem on OS X and macOS. My EOS camera was connected by USB, but EOS Utility couldn’t take control of it. I reported the problem to Canon support. In my experience, they wouldn’t address it. I built EOS Re-Connect so I could repeat the recovery sequence from the menu bar and see where it got stuck.
