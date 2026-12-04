@@ -8,6 +8,14 @@ I developed EOS Re-Connect independently. I have no affiliation with Canon and c
 
 [Download for Mac](https://github.com/Boris-Edu/EOS-Re-Connect/releases/latest/download/EOS-Re-Connect-macOS.zip) · [Project website](https://eos-re-connect.dessimond.com/) · [Release notes](https://github.com/Boris-Edu/EOS-Re-Connect/releases)
 
+## Years of USB connection errors on OS X and macOS
+
+I first ran into this on OS X, and it still happens to me on macOS. My camera is plugged in, but EOS Utility says it can’t establish a USB connection. In this screenshot, it lists Preview as an app to close.
+
+[![EOS Utility 3 alert: Communication with the camera via USB cannot be established. Preview is listed below the message.](docs/media/eos-utility-usb-error.png)](docs/media/eos-utility-usb-error.png)
+
+I reported the problem to Canon support. In my experience, they wouldn’t address it. I built EOS Re-Connect to close the apps using the camera, release the USB connection, and guide me through turning the camera off and on before reopening EOS Utility.
+
 ## Screenshots
 
 | Ready to reconnect | Camera power-cycle prompt |
@@ -15,10 +23,6 @@ I developed EOS Re-Connect independently. I have no affiliation with Canon and c
 | [![The menu bar panel with four queued steps and the Reconnect button](docs/media/menu-bar-panel.png)](docs/media/menu-bar-panel.png) | [![The recovery panel showing two completed steps and a prompt to turn the camera off](docs/media/camera-power-cycle.png)](docs/media/camera-power-cycle.png) |
 
 The second screenshot shows the app interface with a simulated camera connection.
-
-## Why I built it
-
-I kept running into the same tethering problem on OS X and macOS. My EOS camera was connected by USB, but EOS Utility couldn’t take control of it. I reported the problem to Canon support. In my experience, they wouldn’t address it. I built EOS Re-Connect so I could repeat the recovery sequence from the menu bar and see where it got stuck.
 
 ## Use it
 

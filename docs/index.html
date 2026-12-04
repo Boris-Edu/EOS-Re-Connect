@@ -33,6 +33,19 @@
         </div>
       </div>
     </section>
+    <section id="story" class="story" aria-labelledby="story-title"><div class="wrap story-grid">
+      <div>
+        <p class="eyebrow">Why I built it</p>
+        <h2 id="story-title">Years of USB connection errors on OS X and macOS<span>.</span></h2>
+        <p>I first ran into this on OS X, and it still happens to me on macOS. My camera is plugged in, but EOS Utility says it can’t establish a USB connection. In this screenshot, it lists Preview as an app to close.</p>
+        <p>I reported the problem to Canon support. In my experience, they wouldn’t address it. I built EOS Re-Connect to close the apps using the camera, release the USB connection, and guide me through turning the camera off and on before reopening EOS Utility.</p>
+        <a class="source" href="https://github.com/Boris-Edu">Boris on GitHub</a>
+      </div>
+      <figure class="error-shot">
+        <a href="media/eos-utility-usb-error.png"><img src="media/eos-utility-usb-error.png" width="527" height="547" loading="lazy" alt="EOS Utility 3 alert: Communication with the camera via USB cannot be established. Preview is listed below the message."></a>
+        <figcaption>The EOS Utility 3 alert that prompted me to build EOS Re-Connect.</figcaption>
+      </figure>
+    </div></section>
     <section id="recovery" class="wrap chapter">
       <div class="intro"><p class="eyebrow">Using the app</p><h2>Back to <br>tethering<span>.</span></h2>
         <p>Unzip the download, move the app to Applications, and open it. Click the camera in your menu bar and choose <strong>Reconnect</strong>. The panel shows each step as it happens.</p>
@@ -51,10 +64,6 @@
         <figure><a href="media/camera-power-cycle.png"><img src="media/camera-power-cycle.png" alt="Full-size recovery panel showing two completed steps and the active Turn camera off prompt." width="580" height="600" loading="lazy"></a><figcaption><strong>Power-cycle prompt</strong>The highlighted step shows when to switch the camera off. This example uses a simulated connection.</figcaption></figure>
       </div>
     </section>
-    <section id="story" class="story"><div class="wrap story-grid">
-      <div><p class="eyebrow">From the developer</p><h2>Why I built it<span>.</span></h2></div>
-      <div><p class="account">“I kept running into the same USB tethering problem on OS X and macOS. I reported it to Canon support. In my experience, they wouldn’t address it.”</p><p>I built EOS Re-Connect to put the recovery steps in one place and show me when it’s time to power-cycle the camera.</p><a class="source" href="https://github.com/Boris-Edu">Boris on GitHub</a></div>
-    </div></section>
     <section class="wrap install"><div><h2>Installation notes</h2><p>Requires macOS 13 or later and a separate installation of Canon EOS Utility 3. The download is ad-hoc signed and has no Apple notarization. You can also build it locally from the Swift source.</p></div><a class="source" href="https://github.com/Boris-Edu/EOS-Re-Connect/releases">Release notes</a></section>
   </main>
   <footer><div class="wrap"><a class="wordmark" href="#main">EOS Re-Connect</a><a href="https://github.com/Boris-Edu/EOS-Re-Connect/issues">Report an issue</a></div></footer>

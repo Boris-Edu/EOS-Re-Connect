@@ -53,8 +53,11 @@ strong { color: var(--white); }
 h3 { font-size: 1.28rem; line-height: 1.25; letter-spacing: -.03em; }
 .sequence p { margin-top: 5px; }
 .story { background: var(--surface); border-block: 1px solid var(--line); }
-.story .account { color: var(--white); font-size: clamp(1.35rem, 2.1vw, 1.85rem); line-height: 1.35; letter-spacing: -.025em; }
-.story p + p { margin-block: 18px; }
+.story-grid { align-items: center; }
+.story h2 ~ p { margin-block: 18px; }
+.error-shot { margin: 0 auto; width: 100%; max-width: 527px; }
+.error-shot img { display: block; width: 100%; height: auto; }
+.error-shot figcaption { margin-top: 12px; color: var(--muted); }
 .install { padding-block: 45px; display: flex; align-items: center; justify-content: space-between; gap: 32px; }
 .install h2 { font-size: 1.55rem; }
 .install p { margin-top: 10px; max-width: 73ch; }
