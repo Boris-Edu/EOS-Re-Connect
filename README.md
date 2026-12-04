@@ -4,7 +4,7 @@
 
 A macOS menu bar app for the moment your EOS camera is plugged in over USB and EOS Utility 3 still can’t see it.
 
-[Download for Mac](https://github.com/Boris-Edu/EOS-Re-Connect/releases/latest/download/EOS-Re-Connect-macOS.zip) · [Project website](https://boris-edu.github.io/EOS-Re-Connect/) · [Release notes](https://github.com/Boris-Edu/EOS-Re-Connect/releases)
+[Download for Mac](https://github.com/Boris-Edu/EOS-Re-Connect/releases/latest/download/EOS-Re-Connect-macOS.zip) · [Project website](https://eos-re-connect.dessimond.com/) · [Release notes](https://github.com/Boris-Edu/EOS-Re-Connect/releases)
 
 ## Screenshots
 
